@@ -1,2 +1,2 @@
 # cc106-lab-activity-2
-Test
+Hi! I'm Matthew and I am doing an activity for my major!
